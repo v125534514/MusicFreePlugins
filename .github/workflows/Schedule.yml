@@ -33,3 +33,13 @@ jobs:
             git commit -m "chore: update plugins.json"
             git push
           fi
+      - name: Sync to Gitee
+        env:
+          GITEE_KEY: ${{ secrets.GITEE_PRIVATE_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$GITEE_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan gitee.com >> ~/.ssh/known_hosts
+          git remote add gitee git@gitee.com:ronein/MusicFreePlugins.git
+          git push gitee HEAD:main
