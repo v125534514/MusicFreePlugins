@@ -1,11 +1,6 @@
 {
   "plugins": [
     {
-      "name": "5sing",
-      "url": "http:\/\/adad23u.appinstall.life\/dist\/5sing\/index.js",
-      "version": "0.1.1"
-    },
-    {
       "name": "bilibili",
       "url": "http:\/\/adad23u.appinstall.life\/dist\/bilibili\/index.js",
       "version": "0.1.7"
@@ -36,14 +31,14 @@
       "version": "0.2.0"
     },
     {
+      "name": "喜马拉雅",
+      "url": "http:\/\/adad23u.appinstall.life\/dist\/xmly\/index.js",
+      "version": "0.1.4"
+    },
+    {
       "name": "全民K歌",
       "url": "http:\/\/adad23u.appinstall.life\/dist\/qmkg\/index.js",
       "version": "0.1.0"
-    },
-    {
-      "name": "QQ音乐",
-      "url": "http:\/\/adad23u.appinstall.life\/dist\/qq\/index.js",
-      "version": "0.2.1"
     },
     {
       "name": "网易云电台",
