@@ -1,14 +1,14 @@
 {
   "plugins": [
     {
+      "name": "5sing",
+      "url": "http:\/\/adad23u.appinstall.life\/dist\/5sing\/index.js",
+      "version": "0.1.1"
+    },
+    {
       "name": "bilibili",
       "url": "http:\/\/adad23u.appinstall.life\/dist\/bilibili\/index.js",
       "version": "0.1.7"
-    },
-    {
-      "name": "酷我",
-      "url": "http:\/\/adad23u.appinstall.life\/dist\/kuwo\/index.js",
-      "version": "0.1.6"
     },
     {
       "name": "酷狗",
