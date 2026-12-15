@@ -1,6 +1,11 @@
 {
   "plugins": [
     {
+      "name": "5sing",
+      "url": "http:\/\/adad23u.appinstall.life\/dist\/5sing\/index.js",
+      "version": "0.1.1"
+    },
+    {
       "name": "bilibili",
       "url": "http:\/\/adad23u.appinstall.life\/dist\/bilibili\/index.js",
       "version": "0.1.7"
@@ -21,9 +26,9 @@
       "version": "0.1.3"
     },
     {
-      "name": "网易云",
-      "url": "http:\/\/adad23u.appinstall.life\/dist\/netease\/index.js",
-      "version": "0.2.1"
+      "name": "千千音乐",
+      "url": "http:\/\/adad23u.appinstall.life\/dist\/qianqian\/index.js",
+      "version": "0.1.2"
     },
     {
       "name": "咪咕",
